@@ -1,0 +1,61 @@
+body {
+ font-family: Arial, sans-serif;
+ text-align: center;
+ background-color: #c5fcf9;
+ margin: 0;
+ padding: 20px;
+}
+.game-container {
+ max-width: 600px;
+ margin: 0 auto;
+}
+h1 {
+ color: #0d016b;
+}
+.score-timer {
+ display: flex;
+ justify-content: space-around;
+ margin-bottom: 20px;
+ font-size: 1.2em;
+}
+#game-board {
+ display: grid;
+ grid-template-columns: repeat(3, 1fr);
+ gap: 10px;
+ margin-bottom: 20px;
+ justify-content: center;
+}
+.hole {
+ width: 100px;
+ height: 100px;
+ background-color: #89d1f0; /* коричневый — земля */
+ border-radius: 50%;
+ position: relative;
+ overflow: hidden;
+ cursor: url(''), pointer;
+}
+.mole {
+ width: 100px;
+ height: 100px;
+ background-image: url('https://i.pinimg.com/originals/6a/23/cb/6a23cb53548905f46fdc8b46f5cfb2d0.png?nii=t');
+ background-size: cover;
+ position: absolute;
+ bottom: -100px; /* изначально крот под землёй */
+
+ transition: bottom 0.3s;
+}
+.mole.visible {
+ bottom: 0; /* крот появляется */
+}
+#start-btn {
+ padding: 10px 20px;
+ font-size: 1em;
+ background-color: #fec775;
+ color: rgb(0, 0, 0);
+ border: none;
+ border-radius: 5px;
+ cursor: pointer;
+}
+#start-btn:hover {
+ background-color: #ffcf68;
+}
